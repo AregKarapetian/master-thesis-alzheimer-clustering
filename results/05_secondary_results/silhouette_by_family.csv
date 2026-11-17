@@ -1,10 +1,18 @@
-distance family,configuration,feature space,silhouette
-Euclidean (k-means),C1-b,Clinical,0.199
-Euclidean (k-means),I2-b,Images,0.049
-RelMS,I1,Images,0.02
-RelMS,M1,Images + clinical,0.006
-Robust G-Gower,C1,Clinical,0.102
-Robust G-Gower,C2,Clinical + CDR,0.111
-Robust G-Gower,I2,Images,0.023
-Robust G-Gower,M2,Images + clinical,0.022
-Robust G-Gower,M3,Images + clinical + CDR,0.024
+distance family,clinical block,configuration,feature space,silhouette
+Euclidean (k-means),standardised,C1-b,Clinical,0.18
+Euclidean (k-means),standardised,C2-b,Clinical + CDR,0.153
+Euclidean (k-means),–,I2-b,Images,0.042
+G-Gower,"Euclidean, standardised",C1-z,Clinical,0.178
+G-Gower,"Euclidean, standardised",C2-z,Clinical + CDR,0.175
+G-Gower,"Euclidean, standardised",M2-z,Images + clinical,0.024
+G-Gower,"Euclidean, standardised",M3-G-z,Images + clinical + CDR,0.024
+G-Gower,robust Mahalanobis,C1,Clinical,0.133
+G-Gower,robust Mahalanobis,C2,Clinical + CDR,0.11
+G-Gower,robust Mahalanobis,M2,Images + clinical,0.019
+G-Gower,robust Mahalanobis,M3-G,Images + clinical + CDR,0.022
+G-Gower,–,I2,Images,0.018
+RelMS,"Euclidean, standardised",M1-z,Images + clinical,0.008
+RelMS,"Euclidean, standardised",M3-R-z,Images + clinical + CDR,0.008
+RelMS,robust Mahalanobis,M1,Images + clinical,0.007
+RelMS,robust Mahalanobis,M3-R,Images + clinical + CDR,0.007
+RelMS,–,I1,Images,0.023

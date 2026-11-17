@@ -12,29 +12,44 @@ comparison.
 
 Do the images, alone or together with the clinical variables, give clinically meaningful groups of
 patients? The configurations are compared with the Pairwise Separability Index (PSI): how clearly the
-clusters differ on Age, MMSE, nWBV, eTIV and CDR (|Cliff's δ|) and on Education, SES and sex (Total
+clusters differ on Age, MMSE, nWBV, eTIV, Education, SES and CDR (|Cliff's δ|) and on sex (Total
 Variation Distance).
 
 All configurations use the same 216 patients (complete clinical data and all five image types, no
-imputation) and k = 4.
+imputation). Every configuration is fitted for k = 2 to 5, and k is the one at which the best
+configuration reaches the highest PSI (values of k within 0.02 count as tied and the smaller is
+taken). This gives k = 5.
 
-| ID | Data | Method | PSI | Stability (bootstrap ARI) |
+In the k-medoids configurations the clinical quantitative block (Age, MMSE, eTIV, nWBV, plus CDR
+where indicated) uses robust Mahalanobis distance, or Euclidean distance on median/MAD-standardised
+variables in the `-z` versions. Education, SES and sex form a multiclass block (Hamming), and each
+image type is its own block (Euclidean).
+
+| ID | Data | Method | PSI (k = 5) | Stability (bootstrap ARI) |
 |---|---|---|---|---|
-| **C1-b** | Clinical | k-means | **0.50** | **0.75** |
-| C1 | Clinical | Robust G-Gower + PAM | 0.43 | 0.34 |
-| M2 | Images + clinical | Robust G-Gower + PAM | 0.40 | 0.20 |
-| M1 | Images + clinical | RelMS + PAM | 0.40 | – |
-| C2 | Clinical + CDR | Robust G-Gower + PAM | 0.37 | 0.37 |
-| M3 | Images + clinical + CDR | Robust G-Gower + PAM | 0.35 | 0.20 |
-| I2 | Images | G-Gower + PAM | 0.22 | 0.16 |
-| I1 | Images | RelMS + PAM | 0.21 | – |
-| I2-b | Images | k-means | 0.12 | 0.49 |
+| **C1-b** | Clinical | k-means | **0.54** | **0.61** |
+| C2-b | Clinical + CDR | k-means | 0.51 | 0.61 |
+| M2 | Images + clinical | G-Gower + PAM | 0.45 | 0.17 |
+| C1 | Clinical | G-Gower + PAM | 0.45 | 0.32 |
+| C1-z | Clinical | G-Gower + PAM | 0.43 | 0.37 |
+| M3-G | Images + clinical + CDR | G-Gower + PAM | 0.42 | 0.18 |
+| M3-R | Images + clinical + CDR | RelMS + PAM | 0.42 | – |
+| M1-z | Images + clinical | RelMS + PAM | 0.42 | – |
+| M3-G-z | Images + clinical + CDR | G-Gower + PAM | 0.42 | 0.21 |
+| M2-z | Images + clinical | G-Gower + PAM | 0.42 | 0.20 |
+| C2-z | Clinical + CDR | G-Gower + PAM | 0.42 | 0.37 |
+| M1 | Images + clinical | RelMS + PAM | 0.41 | – |
+| M3-R-z | Images + clinical + CDR | RelMS + PAM | 0.41 | – |
+| C2 | Clinical + CDR | G-Gower + PAM | 0.38 | 0.31 |
+| I2 | Images | G-Gower + PAM | 0.26 | 0.15 |
+| I1 | Images | RelMS + PAM | 0.18 | – |
+| I2-b | Images | k-means | 0.18 | 0.42 |
 
-In short: the clinical variables give the clearest and most stable groups (younger healthy, older
-healthy, older men with large heads and very mild impairment, cognitively impaired). Adding the
-images does not improve the separation, and the images on their own give groups that hardly differ
-clinically. Stability is not computed for the RelMS configurations (I1, M1), because new patients
-are assigned with the G-Gower distance.
+In short: the clinical variables with k-means give the clearest and most stable groups (younger
+healthy women, younger healthy men, older healthy women, older men with large heads and very mild
+impairment, cognitively impaired). Adding the images does not improve the separation, and the images
+on their own give groups that hardly differ clinically. Stability is not computed for the RelMS
+configurations, because new patients are assigned with the G-Gower distance.
 
 ---
 
@@ -44,7 +59,7 @@ are assigned with the G-Gower distance.
 ├── requirements.txt        package versions
 ├── src/                    shared code, used by every analysis notebook
 │   ├── setup.ipynb             loads the notebooks below, in this order
-│   ├── config.ipynb            settings and the nine configurations
+│   ├── config.ipynb            settings and the 17 configurations
 │   ├── data_utils.ipynb        the 216 patients; matrix and blocks of each configuration
 │   ├── psi.ipynb               Pairwise Separability Index
 │   ├── clustering_utils.ipynb  fitting a configuration; bootstrap refits
@@ -52,7 +67,7 @@ are assigned with the G-Gower distance.
 │   └── plot_utils.ipynb        figures
 ├── analysis/               the analysis, one notebook per question
 │   ├── 00_project_guide           how the code is organised, with small examples
-│   ├── 01_choose_k                number of clusters
+│   ├── 01_choose_k                number of clusters (PSI of every configuration for k = 2 to 5)
 │   ├── 02_compare_configurations  PSI of every configuration and selection
 │   ├── 03_profile_selected        the selected clusters in detail
 │   ├── 04_stability               stability of the partitions
@@ -95,8 +110,9 @@ the distance; notebook `analysis/07_before_after` compares that method with the 
    which it never imports and which does not build on Windows without C++ Build Tools.
 2. Put the clinical spreadsheet in `notebooks/01_data_pipeline/` (see **Data** below).
 3. Open the notebooks in `analysis/` with the kernel *Python (thesis .venv)* and run them in order.
-   Notebook 02 has to run before 03–07, because they read its selection. Notebook 09 only reads the
-   saved results and can be run on its own once 01–07 have been run.
+   Notebook 01 chooses k, which is then set as `cfg.K` in `src/config.ipynb`. Notebook 02 has to
+   run before 03–07, because they read its selection. Notebook 09 collects the results of 01–07
+   (and redraws the cluster maps), so run it last.
 
 ---
 
