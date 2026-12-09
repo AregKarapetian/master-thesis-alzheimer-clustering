@@ -1,0 +1,68 @@
+{
+  "rule": "highest PSI over configurations and k; ties below 0.02: smallest k, then highest PSI at that k",
+  "by_validation_set": {
+    "all": {
+      "configuration": "C1-b",
+      "k": 5,
+      "psi": 0.5368,
+      "highest psi": 0.5368,
+      "highest at": "C1-b, k = 5",
+      "tied": {
+        "C1-b, k = 5": 0.5368
+      },
+      "also tied at this k": {}
+    },
+    "severity": {
+      "configuration": "C2-b",
+      "k": 2,
+      "psi": 0.7244,
+      "highest psi": 0.7244,
+      "highest at": "C2-b, k = 2",
+      "tied": {
+        "C2-b, k = 2": 0.7244,
+        "C2-b, k = 3": 0.7243,
+        "C1-b, k = 2": 0.7117
+      },
+      "also tied at this k": {
+        "C1-b": 0.7117
+      }
+    },
+    "sociodemographic": {
+      "configuration": "M3-R",
+      "k": 5,
+      "psi": 0.7408,
+      "highest psi": 0.7408,
+      "highest at": "M3-R, k = 5",
+      "tied": {
+        "M3-R, k = 5": 0.7408,
+        "M1, k = 5": 0.7274
+      },
+      "also tied at this k": {
+        "M1": 0.7274
+      }
+    }
+  },
+  "final_configurations": [
+    {
+      "configuration": "C1-b",
+      "k": 5,
+      "validation sets": [
+        "all"
+      ]
+    },
+    {
+      "configuration": "C2-b",
+      "k": 2,
+      "validation sets": [
+        "severity"
+      ]
+    },
+    {
+      "configuration": "M3-R",
+      "k": 5,
+      "validation sets": [
+        "sociodemographic"
+      ]
+    }
+  ]
+}
