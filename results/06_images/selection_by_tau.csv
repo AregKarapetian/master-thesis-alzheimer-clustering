@@ -1,0 +1,10 @@
+τ,set,final configuration,k,PSI
+0.5,all,C1-b,5,0.5368
+0.5,severity,C2-b,2,0.7244
+0.5,sociodemographic,C1-R,5,0.7836
+0.592,all,C1-b,5,0.5368
+0.592,severity,C2-b,2,0.7244
+0.592,sociodemographic,C1-R,5,0.7836
+0.9,all,M3-b,3,0.522
+0.9,severity,C2-b,2,0.7244
+0.9,sociodemographic,C1-R,5,0.7836

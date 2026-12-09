@@ -28,18 +28,15 @@
       }
     },
     "sociodemographic": {
-      "configuration": "M3-R",
+      "configuration": "C1-R",
       "k": 5,
-      "psi": 0.7408,
-      "highest psi": 0.7408,
-      "highest at": "M3-R, k = 5",
+      "psi": 0.7836,
+      "highest psi": 0.7836,
+      "highest at": "C1-R, k = 5",
       "tied": {
-        "M3-R, k = 5": 0.7408,
-        "M1, k = 5": 0.7274
+        "C1-R, k = 5": 0.7836
       },
-      "also tied at this k": {
-        "M1": 0.7274
-      }
+      "also tied at this k": {}
     }
   },
   "final_configurations": [
@@ -58,7 +55,7 @@
       ]
     },
     {
-      "configuration": "M3-R",
+      "configuration": "C1-R",
       "k": 5,
       "validation sets": [
         "sociodemographic"

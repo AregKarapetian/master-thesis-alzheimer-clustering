@@ -1,0 +1,121 @@
+with images,clinical counterpart,set,k,difference,result
+M2,C1,all,2,-0.02,images lower
+M2,C1,all,3,0.066,images higher
+M2,C1,all,4,-0.018,tie
+M2,C1,all,5,0.0,tie
+M2,C1,severity,2,0.006,tie
+M2,C1,severity,3,0.093,images higher
+M2,C1,severity,4,-0.078,images lower
+M2,C1,severity,5,0.009,tie
+M2,C1,sociodemographic,2,-0.165,images lower
+M2,C1,sociodemographic,3,0.029,images higher
+M2,C1,sociodemographic,4,-0.06,images lower
+M2,C1,sociodemographic,5,-0.079,images lower
+M2-z,C1-z,all,2,0.059,images higher
+M2-z,C1-z,all,3,-0.085,images lower
+M2-z,C1-z,all,4,-0.148,images lower
+M2-z,C1-z,all,5,-0.008,tie
+M2-z,C1-z,severity,2,0.234,images higher
+M2-z,C1-z,severity,3,-0.045,images lower
+M2-z,C1-z,severity,4,-0.14,images lower
+M2-z,C1-z,severity,5,-0.016,tie
+M2-z,C1-z,sociodemographic,2,-0.113,images lower
+M2-z,C1-z,sociodemographic,3,-0.271,images lower
+M2-z,C1-z,sociodemographic,4,-0.302,images lower
+M2-z,C1-z,sociodemographic,5,-0.114,images lower
+M1,C1-R,all,2,0.012,tie
+M1,C1-R,all,3,0.054,images higher
+M1,C1-R,all,4,0.009,tie
+M1,C1-R,all,5,0.003,tie
+M1,C1-R,severity,2,0.022,images higher
+M1,C1-R,severity,3,0.086,images higher
+M1,C1-R,severity,4,0.115,images higher
+M1,C1-R,severity,5,0.032,images higher
+M1,C1-R,sociodemographic,2,0.041,images higher
+M1,C1-R,sociodemographic,3,0.024,images higher
+M1,C1-R,sociodemographic,4,-0.198,images lower
+M1,C1-R,sociodemographic,5,-0.056,images lower
+M1-z,C1-R-z,all,2,0.022,images higher
+M1-z,C1-R-z,all,3,-0.007,tie
+M1-z,C1-R-z,all,4,0.031,images higher
+M1-z,C1-R-z,all,5,0.001,tie
+M1-z,C1-R-z,severity,2,0.015,tie
+M1-z,C1-R-z,severity,3,-0.02,tie
+M1-z,C1-R-z,severity,4,0.049,images higher
+M1-z,C1-R-z,severity,5,0.062,images higher
+M1-z,C1-R-z,sociodemographic,2,0.078,images higher
+M1-z,C1-R-z,sociodemographic,3,-0.02,images lower
+M1-z,C1-R-z,sociodemographic,4,-0.023,images lower
+M1-z,C1-R-z,sociodemographic,5,-0.031,images lower
+M2-b,C1-b,all,2,0.001,tie
+M2-b,C1-b,all,3,-0.033,images lower
+M2-b,C1-b,all,4,0.006,tie
+M2-b,C1-b,all,5,-0.029,images lower
+M2-b,C1-b,severity,2,-0.046,images lower
+M2-b,C1-b,severity,3,-0.195,images lower
+M2-b,C1-b,severity,4,0.003,tie
+M2-b,C1-b,severity,5,-0.056,images lower
+M2-b,C1-b,sociodemographic,2,-0.036,images lower
+M2-b,C1-b,sociodemographic,3,-0.157,images lower
+M2-b,C1-b,sociodemographic,4,0.003,tie
+M2-b,C1-b,sociodemographic,5,-0.026,images lower
+M3-G,C2,all,2,0.024,images higher
+M3-G,C2,all,3,0.032,images higher
+M3-G,C2,all,4,-0.011,tie
+M3-G,C2,all,5,0.047,images higher
+M3-G,C2,severity,2,0.023,images higher
+M3-G,C2,severity,3,-0.005,tie
+M3-G,C2,severity,4,0.054,images higher
+M3-G,C2,severity,5,0.128,images higher
+M3-G,C2,sociodemographic,2,-0.009,tie
+M3-G,C2,sociodemographic,3,0.051,images higher
+M3-G,C2,sociodemographic,4,-0.135,images lower
+M3-G,C2,sociodemographic,5,-0.075,images lower
+M3-G-z,C2-z,all,2,0.029,images higher
+M3-G-z,C2-z,all,3,-0.099,images lower
+M3-G-z,C2-z,all,4,-0.099,images lower
+M3-G-z,C2-z,all,5,0.0,tie
+M3-G-z,C2-z,severity,2,0.03,images higher
+M3-G-z,C2-z,severity,3,-0.055,images lower
+M3-G-z,C2-z,severity,4,-0.053,images lower
+M3-G-z,C2-z,severity,5,-0.005,tie
+M3-G-z,C2-z,sociodemographic,2,0.088,images higher
+M3-G-z,C2-z,sociodemographic,3,-0.253,images lower
+M3-G-z,C2-z,sociodemographic,4,-0.296,images lower
+M3-G-z,C2-z,sociodemographic,5,-0.137,images lower
+M3-R,C2-R,all,2,-0.001,tie
+M3-R,C2-R,all,3,0.06,images higher
+M3-R,C2-R,all,4,-0.06,images lower
+M3-R,C2-R,all,5,0.023,images higher
+M3-R,C2-R,severity,2,0.041,images higher
+M3-R,C2-R,severity,3,0.031,images higher
+M3-R,C2-R,severity,4,-0.024,images lower
+M3-R,C2-R,severity,5,0.069,images higher
+M3-R,C2-R,sociodemographic,2,-0.116,images lower
+M3-R,C2-R,sociodemographic,3,0.169,images higher
+M3-R,C2-R,sociodemographic,4,-0.131,images lower
+M3-R,C2-R,sociodemographic,5,0.01,tie
+M3-R-z,C2-R-z,all,2,0.017,tie
+M3-R-z,C2-R-z,all,3,-0.002,tie
+M3-R-z,C2-R-z,all,4,0.025,images higher
+M3-R-z,C2-R-z,all,5,-0.012,tie
+M3-R-z,C2-R-z,severity,2,0.016,tie
+M3-R-z,C2-R-z,severity,3,-0.017,tie
+M3-R-z,C2-R-z,severity,4,0.046,images higher
+M3-R-z,C2-R-z,severity,5,0.042,images higher
+M3-R-z,C2-R-z,sociodemographic,2,0.035,images higher
+M3-R-z,C2-R-z,sociodemographic,3,-0.019,tie
+M3-R-z,C2-R-z,sociodemographic,4,-0.025,images lower
+M3-R-z,C2-R-z,sociodemographic,5,-0.031,images lower
+M3-b,C2-b,all,2,-0.037,images lower
+M3-b,C2-b,all,3,-0.001,tie
+M3-b,C2-b,all,4,0.003,tie
+M3-b,C2-b,all,5,-0.0,tie
+M3-b,C2-b,severity,2,-0.081,images lower
+M3-b,C2-b,severity,3,-0.215,images lower
+M3-b,C2-b,severity,4,-0.011,tie
+M3-b,C2-b,severity,5,-0.041,images lower
+M3-b,C2-b,sociodemographic,2,-0.093,images lower
+M3-b,C2-b,sociodemographic,3,-0.033,images lower
+M3-b,C2-b,sociodemographic,4,-0.01,tie
+M3-b,C2-b,sociodemographic,5,-0.066,images lower

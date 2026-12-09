@@ -1,18 +1,24 @@
-distance family,clinical block,configuration,feature space,silhouette
-Euclidean (k-means),standardised,C1-b,Clinical,0.18
-Euclidean (k-means),standardised,C2-b,Clinical + CDR,0.153
-Euclidean (k-means),–,I2-b,Images,0.042
-G-Gower,"Euclidean, standardised",C1-z,Clinical,0.178
-G-Gower,"Euclidean, standardised",C2-z,Clinical + CDR,0.175
-G-Gower,"Euclidean, standardised",M2-z,Images + clinical,0.024
-G-Gower,"Euclidean, standardised",M3-G-z,Images + clinical + CDR,0.024
-G-Gower,robust Mahalanobis,C1,Clinical,0.133
-G-Gower,robust Mahalanobis,C2,Clinical + CDR,0.11
-G-Gower,robust Mahalanobis,M2,Images + clinical,0.019
-G-Gower,robust Mahalanobis,M3-G,Images + clinical + CDR,0.022
-G-Gower,–,I2,Images,0.018
-RelMS,"Euclidean, standardised",M1-z,Images + clinical,0.008
-RelMS,"Euclidean, standardised",M3-R-z,Images + clinical + CDR,0.008
-RelMS,robust Mahalanobis,M1,Images + clinical,0.007
-RelMS,robust Mahalanobis,M3-R,Images + clinical + CDR,0.007
-RelMS,–,I1,Images,0.023
+,distance family,clinical block,k = 2,k = 3,k = 4,k = 5
+C1-z,G-Gower,"Euclidean, standardised",0.168,0.212,0.166,0.178
+C2-z,G-Gower,"Euclidean, standardised",0.179,0.212,0.16,0.175
+M2-z,G-Gower,"Euclidean, standardised",0.056,0.031,0.022,0.024
+M3-G-z,G-Gower,"Euclidean, standardised",0.061,0.032,0.023,0.024
+C1,G-Gower,robust Mahalanobis,0.182,0.097,0.102,0.133
+C2,G-Gower,robust Mahalanobis,0.17,0.097,0.111,0.11
+M2,G-Gower,robust Mahalanobis,0.072,0.027,0.022,0.019
+M3-G,G-Gower,robust Mahalanobis,0.064,0.026,0.024,0.022
+I2,G-Gower,–,0.023,0.017,0.023,0.018
+C1-R-z,RelMS,"Euclidean, standardised",0.011,0.013,0.01,0.008
+C2-R-z,RelMS,"Euclidean, standardised",0.01,0.013,0.01,0.008
+M1-z,RelMS,"Euclidean, standardised",0.011,0.013,0.008,0.008
+M3-R-z,RelMS,"Euclidean, standardised",0.01,0.013,0.009,0.008
+C1-R,RelMS,robust Mahalanobis,0.012,0.006,0.008,0.008
+C2-R,RelMS,robust Mahalanobis,0.012,0.006,0.008,0.008
+M1,RelMS,robust Mahalanobis,0.012,0.007,0.006,0.007
+M3-R,RelMS,robust Mahalanobis,0.012,0.007,0.005,0.007
+I1,RelMS,–,0.031,0.025,0.02,0.023
+C1-b,k-means,standardised,0.205,0.197,0.199,0.18
+C2-b,k-means,standardised,0.234,0.194,0.198,0.153
+M2-b,k-means,standardised,0.069,0.056,0.054,0.046
+M3-b,k-means,standardised,0.071,0.055,0.049,0.04
+I2-b,k-means,–,0.057,0.041,0.049,0.042

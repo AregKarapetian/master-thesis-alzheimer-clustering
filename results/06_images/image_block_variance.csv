@@ -1,0 +1,6 @@
+,image,total variance,share of the image variance (%)
+cor,coronal,26.0,18.2
+gfc_sag,atlas sagittal,26.2,18.3
+gfc_tra,atlas transverse,25.3,17.6
+masked_tra,masked transverse,15.3,10.7
+sbj_sag,native sagittal,50.5,35.2
